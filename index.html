@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pickles E-commerce — A demonstration online store showcasing traditional Indian pickles, regional varieties, vegetarian and non-vegetarian pickles, and combo packs.">
+  <title>Pickles E-commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Promotional Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store announcement">
+    <div class="container announcement-inner">
+      <p>Bring Home the Taste of Traditional Indian Pickles! <span class="demo-pill">Demo Storefront</span></p>
+    </div>
+  </div>
+
+  <!-- Sticky E-commerce Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button
+        type="button"
+        class="icon-btn mobile-menu-btn"
+        id="mobile-menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+      >
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="#home" class="brand-logo" aria-label="Pickles E-commerce Home">
+        <span class="brand-mark" aria-hidden="true">PE</span>
+        <span class="brand-text">Pickles E-commerce</span>
+      </a>
+
+      <!-- Center Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li class="nav-dropdown-item">
+            <a href="#bestsellers" class="nav-link has-dropdown" aria-haspopup="true" aria-expanded="false">
+              All Pickles
+              <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true" fill="currentColor">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu" aria-label="Pickle categories">
+              <li><a href="#bestsellers" data-filter-category="all">All Pickle Varieties</a></li>
+              <li><a href="#bestsellers" data-filter-category="mango">Mango Pickles</a></li>
+              <li><a href="#bestsellers" data-filter-category="lemon">Lemon Pickles</a></li>
+              <li><a href="#bestsellers" data-filter-category="chilli">Chilli Pickles</a></li>
+              <li><a href="#bestsellers" data-filter-category="mixed">Mixed Vegetable Pickles</a></li>
+              <li><a href="#bestsellers" data-filter-category="regional">Regional Special Pickles</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown-item">
+            <a href="#bestsellers" class="nav-link has-dropdown" data-filter-category="veg" aria-haspopup="true" aria-expanded="false">
+              Veg Pickles
+              <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true" fill="currentColor">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu" aria-label="Vegetarian pickle categories">
+              <li><a href="#bestsellers" data-filter-category="veg">All Veg Pickles</a></li>
+              <li><a href="#bestsellers" data-filter-category="mango">Mango &amp; Avakaya</a></li>
+              <li><a href="#bestsellers" data-filter-category="lemon">Lemon &amp; Citrus</a></li>
+              <li><a href="#bestsellers" data-filter-category="chilli">Red &amp; Green Chilli</a></li>
+              <li><a href="#bestsellers" data-filter-category="mixed">Mixed Veg &amp; Gongura</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown-item">
+            <a href="#bestsellers" class="nav-link has-dropdown" data-filter-category="nonveg" aria-haspopup="true" aria-expanded="false">
+              Non-Veg Pickles
+              <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true" fill="currentColor">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu" aria-label="Non-vegetarian pickle categories">
+              <li><a href="#bestsellers" data-filter-category="nonveg">All Non-Veg Pickles</a></li>
+              <li><a href="#new-arrivals">Chicken &amp; Prawn Picks</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Side Action Icons -->
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="header-search-toggle" aria-label="Search pickles" aria-expanded="false" aria-controls="header-search-bar">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="account-modal-btn" aria-label="Demo account interface">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn badge-btn" id="wishlist-modal-btn" aria-label="View wishlist">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="count-badge" id="wishlist-count" aria-live="polite">0</span>
+        </button>
+
+        <button type="button" class="icon-btn badge-btn cart-trigger" id="cart-toggle-btn" aria-label="Open shopping cart" aria-controls="cart-drawer">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="count-badge count-badge-accent" id="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Responsive Search Bar -->
+    <div class="header-search-bar" id="header-search-bar" hidden>
+      <div class="container header-search-inner">
+        <form class="search-form" id="header-search-form" role="search">
+          <label for="header-search-input" class="sr-only">Search pickles by name or category</label>
+          <input
+            type="search"
+            id="header-search-input"
+            placeholder="Search mango, avakaya, gongura, chicken, garlic..."
+            autocomplete="off"
+          >
+          <button type="submit" class="btn btn-primary btn-sm">Search</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="header-search-close" aria-label="Close search">Close</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="mobile-nav-backdrop" hidden></div>
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-nav-header">
+      <span class="brand-text">Pickles E-commerce</span>
+      <button type="button" class="icon-btn" id="mobile-nav-close" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav-body">
+      <form class="mobile-search-form" id="mobile-search-form" role="search">
+        <label for="mobile-search-input" class="sr-only">Search pickles</label>
+        <input type="search" id="mobile-search-input" placeholder="Search pickles..." autocomplete="off">
+        <button type="submit" class="btn btn-primary btn-sm">Go</button>
+      </form>
+
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li>
+          <button type="button" class="mobile-submenu-toggle" aria-expanded="false">
+            All Pickles
+            <span aria-hidden="true">+</span>
+          </button>
+          <ul class="mobile-submenu" hidden>
+            <li><a href="#bestsellers" data-filter-category="all">All Pickle Varieties</a></li>
+            <li><a href="#bestsellers" data-filter-category="mango">Mango Pickles</a></li>
+            <li><a href="#bestsellers" data-filter-category="lemon">Lemon Pickles</a></li>
+            <li><a href="#bestsellers" data-filter-category="chilli">Chilli Pickles</a></li>
+            <li><a href="#bestsellers" data-filter-category="mixed">Mixed Vegetable Pickles</a></li>
+            <li><a href="#bestsellers" data-filter-category="regional">Regional Special Pickles</a></li>
+          </ul>
+        </li>
+        <li><a href="#bestsellers" class="mobile-nav-link" data-filter-category="veg">Veg Pickles</a></li>
+        <li><a href="#bestsellers" class="mobile-nav-link" data-filter-category="nonveg">Non-Veg Pickles</a></li>
+        <li><a href="#combos" class="mobile-nav-link">Combo Packs</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+
+      <div class="mobile-nav-actions">
+        <button type="button" class="btn btn-outline btn-full" id="mobile-wishlist-btn">Wishlist</button>
+        <button type="button" class="btn btn-primary btn-full" id="mobile-cart-btn">Open Shopping Cart</button>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Section 01 – Hero Banner -->
+    <section class="hero-section" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="section-eyebrow">Traditional Indian Pickle Storefront • Portfolio Demo</span>
+          <h1 id="hero-heading">Traditional Flavours. Unforgettable Taste.</h1>
+          <p class="hero-subtitle">
+            Explore a delicious collection of traditional Indian pickles, prepared with inspiration from regional flavours and timeless food traditions.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#bestsellers" class="btn btn-primary btn-lg">Shop All Pickles</a>
+            <a href="#categories" class="btn btn-outline btn-lg">Explore Collections</a>
+          </div>
+          <p class="demo-disclaimer-inline">
+            Fictional demo e-commerce store — illustrative prices, ratings, and order flow for presentation only.
+          </p>
+        </div>
+
+        <div class="hero-media">
+          <div class="media-frame media-hero">
+            <img
+              src="assets/images/Arranging_Indian_pickles_on_table_fa84c285.png"
+              alt="Arranged traditional Indian pickle jars and serving bowls of mango pickle, lemon pickle, red chilli pickle, and mixed vegetable pickle"
+              width="1200"
+              height="800"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02 – Shop by Category -->
+    <section class="section section-surface" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Curated Categories</span>
+          <h2 id="categories-heading">Explore Our Pickle Collections.</h2>
+        </div>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/Mango_pickle_in_bowl_fe850e0b.png" alt="Traditional Indian Mango Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="category-body">
+              <h3>Mango Pickles</h3>
+              <p>Classic raw mango and bold regional avakaya styles with rich traditional spice blends.</p>
+              <a href="#bestsellers" class="text-link" data-filter-category="mango">Shop Now <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/Indian_lemon_pickle_in_bowl_7e01c176.png" alt="Tangy Indian Lemon Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="category-body">
+              <h3>Lemon Pickles</h3>
+              <p>Bright, tangy citrus pickles crafted to pair effortlessly with everyday meals and snacks.</p>
+              <a href="#bestsellers" class="text-link" data-filter-category="lemon">Shop Now <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/Indian_chilli_pickles_in_bowls_9eba504a.png" alt="Spicy Indian Chilli Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="category-body">
+              <h3>Chilli Pickles</h3>
+              <p>Vibrant red and green chilli varieties delivering bold heat and aromatic spice notes.</p>
+              <a href="#bestsellers" class="text-link" data-filter-category="chilli">Shop Now <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/Indian_mixed_vegetable_pickle_in…_1f8f976a.png" alt="Mixed Vegetable Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="category-body">
+              <h3>Mixed Vegetable Pickles</h3>
+              <p>A vibrant medley of assorted vegetables seasoned in classic Indian spice traditions.</p>
+              <a href="#bestsellers" class="text-link" data-filter-category="mixed">Shop Now <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/Indian_pickle_served_in_bowl_266a8fbd.png" alt="Non-Veg Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="category-body">
+              <h3>Non-Veg Pickles</h3>
+              <p>Rich, robustly spiced meat and coastal seafood pickle varieties inspired by regional recipes.</p>
+              <a href="#bestsellers" class="text-link" data-filter-category="nonveg">Shop Now <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/Indian_pickle_jars_on_runner_12211a21.png" alt="Regional Special Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="category-body">
+              <h3>Regional Special Pickles</h3>
+              <p>Distinctive regional favourites including gongura, garlic, tomato, and ginger pickles.</p>
+              <a href="#bestsellers" class="text-link" data-filter-category="regional">Shop Now <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03 – Bestselling Pickles (Interactive Catalog Controls + 8 Bestsellers) -->
+    <section class="section" id="bestsellers" aria-labelledby="bestsellers-heading">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <span class="section-eyebrow">Popular Picks</span>
+            <h2 id="bestsellers-heading">Customer Favourite Pickles.</h2>
+            <p class="section-note">All prices, weights, discounts, and star ratings are illustrative demo information.</p>
+          </div>
+          <div class="catalog-sort-wrap">
+            <label for="catalog-sort" class="sort-label">Sort by:</label>
+            <select id="catalog-sort" class="form-select">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Interactive Search & Category Filter Toolbar -->
+        <div class="catalog-controls" role="region" aria-label="Filter and search pickles">
+          <div class="filter-pills" id="category-filter-pills" role="tablist" aria-label="Filter by pickle category">
+            <button type="button" class="filter-pill is-active" data-category="all">All Bestsellers</button>
+            <button type="button" class="filter-pill" data-category="veg">Veg Pickles</button>
+            <button type="button" class="filter-pill" data-category="nonveg">Non-Veg Pickles</button>
+            <button type="button" class="filter-pill" data-category="mango">Mango</button>
+            <button type="button" class="filter-pill" data-category="lemon">Lemon</button>
+            <button type="button" class="filter-pill" data-category="chilli">Chilli</button>
+            <button type="button" class="filter-pill" data-category="mixed">Mixed Veg</button>
+            <button type="button" class="filter-pill" data-category="regional">Regional Special</button>
+          </div>
+
+          <div class="inline-search-box">
+            <label for="catalog-search-input" class="sr-only">Filter pickles by keyword</label>
+            <input
+              type="search"
+              id="catalog-search-input"
+              placeholder="Filter products..."
+              autocomplete="off"
+            >
+            <button type="button" class="btn btn-ghost btn-sm" id="reset-filters-btn" hidden>Reset</button>
+          </div>
+        </div>
+
+        <p class="active-filter-status" id="active-filter-status" aria-live="polite"></p>
+
+        <div class="product-grid" id="bestsellers-grid">
+          <!-- Rendered dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04 – Traditional Specialties -->
+    <section class="section section-surface" id="specialties" aria-labelledby="specialties-heading">
+      <div class="container split-feature">
+        <div class="split-feature-media">
+          <div class="media-frame media-4x3">
+            <img
+              src="assets/images/Traditional_Indian_pickle_variet…_e6eea7da.png"
+              alt="Traditional Indian pickle specialties arranged in brass and stoneware serving bowls"
+              loading="lazy"
+              width="900"
+              height="700"
+            >
+          </div>
+        </div>
+
+        <div class="split-feature-content">
+          <span class="section-eyebrow">Culinary Heritage</span>
+          <h2 id="specialties-heading">A Taste of Tradition in Every Jar.</h2>
+          <p class="lead-text">
+            Celebrate timeless Indian accompaniments crafted to complement rice, rotis, dosas, parathas, and festive thalis.
+          </p>
+
+          <div class="specialty-list">
+            <article class="specialty-item">
+              <h3>Authentic Mango Pickles</h3>
+              <p>Classic tangy mango cuts balanced with warm mustard and aromatic spice blends inspired by traditional pantry favourites.</p>
+            </article>
+            <article class="specialty-item">
+              <h3>Traditional Andhra Pickles</h3>
+              <p>Bold, vibrant coastal-inspired varieties known for their deep colour, punchy chilli character, and rich flavour.</p>
+            </article>
+            <article class="specialty-item">
+              <h3>Spicy Regional Pickles</h3>
+              <p>Robust chilli, garlic, and tangy leaf pickles tailored for spice enthusiasts seeking authentic regional zest.</p>
+            </article>
+            <article class="specialty-item">
+              <h3>Special Non-Veg Pickles</h3>
+              <p>Distinctive non-vegetarian pickle varieties seasoned in rich regional spice mixes for indulgent meal pairings.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05 – Regional Pickle Collections -->
+    <section class="section" id="regional" aria-labelledby="regional-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Across India</span>
+          <h2 id="regional-heading">Discover Flavours From Different Regions.</h2>
+        </div>
+
+        <div class="regional-grid">
+          <article class="regional-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/Andhra_pickles_on_banana_leaf_2350c19f.png" alt="Andhra Special Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="regional-body">
+              <h3>Andhra Special Pickles</h3>
+              <p>Famous for bold red chilli warmth, toasted mustard depth, and iconic avakaya and gongura varieties.</p>
+              <a href="#bestsellers" class="btn btn-outline btn-sm" data-filter-category="regional">Explore Collection</a>
+            </div>
+          </article>
+
+          <article class="regional-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/Telangana_pickle_spread_arranged…_ac823779.png" alt="Telangana Special Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="regional-body">
+              <h3>Telangana Special Pickles</h3>
+              <p>Earthy spice combinations featuring robust garlic, spiced tomato, and rich regional seasoning profiles.</p>
+              <a href="#bestsellers" class="btn btn-outline btn-sm" data-filter-category="regional">Explore Collection</a>
+            </div>
+          </article>
+
+          <article class="regional-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/South_Indian_breakfast_serving_food_53049dd8.png" alt="South Indian Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="regional-body">
+              <h3>South Indian Pickles</h3>
+              <p>Bright citrus, ginger, and tangy accompaniments suited for steamed rice, idli, dosa, and curd rice.</p>
+              <a href="#bestsellers" class="btn btn-outline btn-sm" data-filter-category="lemon">Explore Collection</a>
+            </div>
+          </article>
+
+          <article class="regional-card">
+            <div class="media-frame media-4x3">
+              <img src="assets/images/Indian_pickles_in_brass_bowls_dad7ab62.png" alt="Traditional Indian Pickles collection" loading="lazy" width="800" height="600">
+            </div>
+            <div class="regional-body">
+              <h3>Traditional Indian Pickles</h3>
+              <p>Beloved pan-Indian classics from sweet-and-tangy mango chutneys to mixed vegetable medleys.</p>
+              <a href="#bestsellers" class="btn btn-outline btn-sm" data-filter-category="all">Explore Collection</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06 – Why Choose Our Pickles? -->
+    <section class="section section-surface" id="why-choose" aria-labelledby="why-choose-heading">
+      <div class="container split-feature split-feature-reverse">
+        <div class="split-feature-media">
+          <div class="media-frame media-4x3">
+            <img
+              src="assets/images/Jars_of_Indian_pickles_on_7f737499.png"
+              alt="Assorted traditional Indian pickle jars displayed on a warm wooden shelf"
+              loading="lazy"
+              width="900"
+              height="700"
+            >
+          </div>
+        </div>
+
+        <div class="split-feature-content">
+          <span class="section-eyebrow">Our Promise</span>
+          <h2 id="why-choose-heading">Bringing Traditional Flavours to Your Table.</h2>
+          <p class="lead-text">
+            Designed around a smooth online shopping experience so you can browse regional favourites, compare pack sizes, and build your pantry effortlessly.
+          </p>
+
+          <div class="benefits-grid">
+            <div class="benefit-card">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2l3 6 6 .9-4.5 4.4 1.1 6.2L12 16.5l-5.6 3 1.1-6.2L3 8.9 9 8z"/>
+                </svg>
+              </div>
+              <h3>Wide Variety of Pickles</h3>
+              <p>Browse vegetarian, non-vegetarian, tangy, sweet, and spicy styles in one place.</p>
+            </div>
+
+            <div class="benefit-card">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+              </div>
+              <h3>Convenient Online Shopping</h3>
+              <p>Quick filtering, clear pricing, wishlist saving, and an intuitive cart sidebar.</p>
+            </div>
+
+            <div class="benefit-card">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                </svg>
+              </div>
+              <h3>Multiple Packaging Options</h3>
+              <p>Choose from convenient 250g, 500g, and 1kg demo pack sizes to match your household.</p>
+            </div>
+
+            <div class="benefit-card">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 21s-6-4.35-6-10a6 6 0 1 1 12 0c0 5.65-6 10-6 10z"/>
+                  <circle cx="12" cy="11" r="2"/>
+                </svg>
+              </div>
+              <h3>Traditional Regional Collections</h3>
+              <p>Dedicated sections highlighting Andhra, Telangana, South Indian, and classic flavours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 07 – Special Combo Packs -->
+    <section class="section" id="combos" aria-labelledby="combos-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Curated Bundles</span>
+          <h2 id="combos-heading">More Flavours. More Choices.</h2>
+          <p class="section-note">Select a combo pack size and add curated trios to your demo cart.</p>
+        </div>
+
+        <div class="combo-grid" id="combos-grid">
+          <!-- Rendered dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 08 – Promotional Banner -->
+    <section class="section promo-section" aria-labelledby="promo-heading">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-content">
+            <span class="section-eyebrow section-eyebrow-light">Everyday Meal Companions</span>
+            <h2 id="promo-heading">Add a Traditional Twist to Every Meal.</h2>
+            <p>
+              Discover your favourite pickle varieties and bring home flavours inspired by Indian food traditions.
+            </p>
+            <a href="#bestsellers" class="btn btn-accent btn-lg">Shop Pickles</a>
+          </div>
+          <div class="promo-media">
+            <div class="media-frame media-promo">
+              <img
+                src="assets/images/Indian_dining_table_meal_spread_ff939770.png"
+                alt="Traditional Indian dining spread with rice, flatbreads, and pickle jars"
+                loading="lazy"
+                width="1200"
+                height="650"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 09 – New Arrivals -->
+    <section class="section section-surface" id="new-arrivals" aria-labelledby="new-arrivals-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Latest Additions</span>
+          <h2 id="new-arrivals-heading">Explore Our Latest Collections.</h2>
+          <p class="section-note">Six additional fictional demo pickle varieties across vegetarian and non-vegetarian styles.</p>
+        </div>
+
+        <div class="product-grid product-grid-3col" id="new-arrivals-grid">
+          <!-- Rendered dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10 – Product Information & Storage -->
+    <section class="section" id="product-info" aria-labelledby="product-info-heading">
+      <div class="container split-feature">
+        <div class="split-feature-media">
+          <div class="media-frame media-4x3">
+            <img
+              src="assets/images/Glass_pickle_jars_on_surface_82f320f3.png"
+              alt="Three glass pickle jars showing 250g, 500g, and 1kg demo packaging options"
+              loading="lazy"
+              width="900"
+              height="700"
+            >
+          </div>
+        </div>
+
+        <div class="split-feature-content">
+          <span class="section-eyebrow">Customer Guide</span>
+          <h2 id="product-info-heading">Know More About Your Pickles.</h2>
+
+          <div class="info-accordion-grid">
+            <div class="info-block">
+              <h3>Available Product Weights</h3>
+              <p>Demo products are showcased in <strong>250g</strong>, <strong>500g</strong>, and <strong>1kg</strong> jar options so you can select your preferred portion size.</p>
+            </div>
+            <div class="info-block">
+              <h3>Packaging Information</h3>
+              <p>Each item is presented in a sealed retail jar format in this demo catalogue, designed for convenient kitchen storage and tabletop serving.</p>
+            </div>
+            <div class="info-block">
+              <h3>Storage Instructions</h3>
+              <p>Store jars in a cool, dry place away from direct sunlight. Always use a clean, dry spoon when serving pickles.</p>
+            </div>
+          </div>
+
+          <!-- Product-specific demo info lookup (only shows fields defined in demo product data) -->
+          <div class="product-spec-lookup">
+            <label for="info-product-select" class="spec-lookup-label">Check Demo Product Notes (Ingredients &amp; Allergen Info where listed):</label>
+            <select id="info-product-select" class="form-select">
+              <!-- Populated dynamically from demo catalog -->
+            </select>
+            <div class="spec-lookup-result" id="spec-lookup-result" aria-live="polite">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11 – Customer Testimonials -->
+    <section class="section section-surface" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Illustrative Feedback</span>
+          <h2 id="testimonials-heading">Flavours That Bring Smiles.</h2>
+          <p class="section-note">Fictional demo customer testimonials created for presentation purposes.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 demo rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              "The Andhra Avakaya and Gongura pickles in this demo selection capture everything we love about traditional regional lunches."
+            </blockquote>
+            <footer class="testimonial-author">
+              <strong>Aarav K.</strong>
+              <span>Fictional Demo Customer • Hyderabad</span>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 demo rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              "Being able to switch between 250g, 500g, and 1kg sizes right on the product card makes picking combos effortless."
+            </blockquote>
+            <footer class="testimonial-author">
+              <strong>Meera S.</strong>
+              <span>Fictional Demo Customer • Bengaluru</span>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 demo rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              "The Traditional Veg Combo pairs wonderfully with warm rice and rotis. Clean layout and smooth shopping flow."
+            </blockquote>
+            <footer class="testimonial-author">
+              <strong>Rohan V.</strong>
+              <span>Fictional Demo Customer • Chennai</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 12 – Newsletter Subscription -->
+    <section class="section newsletter-section" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container newsletter-box">
+        <div class="newsletter-copy">
+          <span class="section-eyebrow">Newsletter Demo</span>
+          <h2 id="newsletter-heading">Stay Connected With Our Latest Collections.</h2>
+          <p>
+            Enter your email address below to preview our front-end newsletter sign-up experience. No real emails are stored or sent.
+          </p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <div class="newsletter-input-row">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              placeholder="you@example.com"
+              required
+              aria-describedby="newsletter-feedback"
+            >
+            <button type="submit" class="btn btn-secondary">Subscribe</button>
+          </div>
+          <p class="form-feedback" id="newsletter-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section 13 – Frequently Asked Questions -->
+    <section class="section section-surface" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-eyebrow">Common Questions</span>
+          <h2 id="faq-heading">Frequently Asked Questions.</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What types of pickles are available?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Our demo catalog features Mango, Lemon, Chilli, Mixed Vegetable, Non-Veg, and Regional Special pickles such as Andhra Avakaya, Gongura, Tomato, and Garlic pickles.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What product sizes are available?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Individual pickles are available in 250g, 500g, and 1kg demo pack options. Combo packs are offered in multi-jar bundles.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do you offer vegetarian and non-vegetarian pickles?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes. You can browse dedicated Vegetarian Pickles and Non-Vegetarian Pickles collections using the header navigation or the category filter pills.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I purchase pickle combo packs?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes. Visit the Special Combo Packs section to select between the Traditional Veg Combo, Andhra Special Combo, and Pickle Lovers Combo and add them directly to your demo cart.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How should I store the pickles?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>As general demo guidance, keep jars tightly closed in a cool, dry place away from moisture, and use a clean, dry spoon for serving.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Where can I find product ingredients?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Where listed in the demo catalog, product notes and allergen details appear in the Quick View modal and in the "Know More About Your Pickles" lookup section.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How can I place an order?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Select your desired weight, click "Add to Cart", open the shopping cart sidebar, and proceed to the Demonstration Checkout form. No real payment or order submission occurs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 14 – Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 id="contact-heading">We're Here to Help.</h2>
+          <p class="lead-text">
+            Have a question about our demo pickle collections or combo packs? Send a message using the demonstration enquiry form.
+          </p>
+
+          <div class="contact-details-card">
+            <h3>Demo Store Contact Details</h3>
+            <ul class="contact-list">
+              <li>
+                <strong>Phone (Demo):</strong>
+                <span>+91 99999 00000</span>
+              </li>
+              <li>
+                <strong>Email (Demo):</strong>
+                <a href="mailto:support@pickles.example">support@pickles.example</a>
+              </li>
+              <li>
+                <strong>Address (Demo):</strong>
+                <span>Plot 00, Demo Food Market Avenue, Hyderabad, India.</span>
+              </li>
+            </ul>
+            <p class="demo-notice-box">
+              <strong>Demonstration Notice:</strong> This contact form validates input on the front end only and does not submit data to a real server or backend.
+            </p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-name" name="fullName" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="contact-email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-phone">Phone Number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="contact-phone" name="phone" placeholder="+91 99999 00000" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Order or product question" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-enquiry">Product Enquiry</label>
+            <select id="contact-enquiry" name="productEnquiry" class="form-select">
+              <option value="General Enquiry">General Store Enquiry</option>
+              <option value="Mango Pickles">Mango Pickles</option>
+              <option value="Andhra Avakaya Pickle">Andhra Avakaya Pickle</option>
+              <option value="Non-Veg Pickles">Non-Veg Pickles</option>
+              <option value="Special Combo Packs">Special Combo Packs</option>
+              <option value="Bulk / Gift Pack Demo">Bulk / Gift Pack Demo</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg">Send Demo Message</button>
+          <p class="form-feedback" id="contact-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 15 – Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo brand-logo-footer">
+          <span class="brand-mark" aria-hidden="true">PE</span>
+          <span class="brand-text">Pickles E-commerce</span>
+        </a>
+        <p>
+          A fictional demonstration storefront showcasing traditional Indian pickles, regional varieties, and combo packs in an accessible online shopping experience.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h3>Quick Navigation</h3>
+        <ul>
+          <li><a href="#bestsellers" data-filter-category="veg">Vegetarian Pickles</a></li>
+          <li><a href="#bestsellers" data-filter-category="nonveg">Non-Vegetarian Pickles</a></li>
+          <li><a href="#combos">Combo Collections</a></li>
+          <li><a href="#contact">Customer Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h3>Demo Contact</h3>
+        <ul>
+          <li>Phone: +91 99999 00000</li>
+          <li>Email: support@pickles.example</li>
+          <li>Plot 00, Demo Food Market Avenue, Hyderabad, India.</li>
+        </ul>
+      </div>
+
+      <div class="footer-social-col">
+        <h3>Connect (Demo)</h3>
+        <div class="social-placeholders">
+          <a href="#newsletter" class="social-pill" aria-label="Demo Instagram placeholder">Instagram</a>
+          <a href="#newsletter" class="social-pill" aria-label="Demo Facebook placeholder">Facebook</a>
+          <a href="#newsletter" class="social-pill" aria-label="Demo YouTube placeholder">YouTube</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Pickles E-commerce. All Rights Reserved.</p>
+        <p>Fictional Demo Website for Portfolio &amp; Presentation Purposes Only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Sidebar Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="cart-header">
+      <h2 id="cart-drawer-title">Your Shopping Cart</h2>
+      <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Close shopping cart">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-items" id="cart-items-container">
+      <!-- Rendered dynamically by script.js -->
+    </div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-summary-row">
+        <span>Illustrative Demo Subtotal</span>
+        <strong id="cart-subtotal">&#8377;0</strong>
+      </div>
+      <p class="cart-demo-note">Demonstration cart — no real payment or order processing.</p>
+      <button type="button" class="btn btn-primary btn-full btn-lg" id="proceed-checkout-btn">Proceed to Demo Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title" hidden>
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" id="qv-close-btn" aria-label="Close quick view">&times;</button>
+      <div class="quickview-body" id="quickview-body">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Modal -->
+  <div class="modal-backdrop" id="wishlist-modal" role="dialog" aria-modal="true" aria-labelledby="wishlist-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="wishlist-close-btn" aria-label="Close wishlist">&times;</button>
+      <h2 id="wishlist-title">Your Saved Wishlist (Demo)</h2>
+      <div class="wishlist-list" id="wishlist-items-container">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo Account Modal -->
+  <div class="modal-backdrop" id="account-modal" role="dialog" aria-modal="true" aria-labelledby="account-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="account-close-btn" aria-label="Close demo account dialog">&times;</button>
+      <span class="section-eyebrow">Demo Interface</span>
+      <h2 id="account-title">Guest Account Preview</h2>
+      <p class="modal-subtitle">This is a fictional demonstration account view. No login or personal data is stored on a server.</p>
+      <div class="account-demo-card">
+        <p><strong>Profile Name:</strong> Demo Shopper</p>
+        <p><strong>Region:</strong> Hyderabad, India (Illustrative)</p>
+        <p><strong>Saved Wishlist Items:</strong> <span id="account-wishlist-count">0</span></p>
+        <p><strong>Current Cart Items:</strong> <span id="account-cart-count">0</span></p>
+      </div>
+      <div class="account-demo-actions">
+        <button type="button" class="btn btn-outline" id="account-open-wishlist">View Wishlist</button>
+        <button type="button" class="btn btn-primary" id="account-open-cart">Open Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo Checkout Modal -->
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" id="checkout-close-btn" aria-label="Close demo checkout">&times;</button>
+      <span class="section-eyebrow">Demonstration Checkout</span>
+      <h2 id="checkout-title">Demo Order Checkout</h2>
+      <div class="demo-notice-box">
+        <strong>Demonstration Only:</strong> Do not enter sensitive personal or payment details. No payment is collected and no real order is submitted.
+      </div>
+
+      <div class="checkout-layout" id="checkout-form-view">
+        <form id="checkout-form" class="checkout-form" novalidate>
+          <div class="form-group">
+            <label for="checkout-name">Customer Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="checkout-name" name="customerName" placeholder="Demo customer name" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkout-email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="checkout-email" name="email" placeholder="demo@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="checkout-phone">Phone Number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="checkout-phone" name="phone" placeholder="+91 99999 00000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="checkout-address">Delivery Address <span aria-hidden="true">*</span></label>
+            <textarea id="checkout-address" name="address" rows="3" placeholder="Demo street address, city, PIN code" required></textarea>
+          </div>
+          <p class="form-feedback" id="checkout-feedback" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-full btn-lg">Confirm Demo Order</button>
+        </form>
+
+        <div class="checkout-summary">
+          <h3>Order Summary</h3>
+          <div id="checkout-summary-items" class="checkout-summary-items"></div>
+          <div class="checkout-total-row">
+            <span>Demo Order Total</span>
+            <strong id="checkout-total-amount">&#8377;0</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="checkout-confirmation" id="checkout-confirmation-view" hidden>
+        <div class="confirmation-badge" aria-hidden="true">&#10003;</div>
+        <h3>Demo Order Confirmed!</h3>
+        <p id="checkout-confirmation-text"></p>
+        <button type="button" class="btn btn-primary" id="checkout-done-btn">Continue Browsing</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Bottom-Right WhatsApp Demo Widget -->
+  <div class="whatsapp-widget" id="whatsapp-widget">
+    <div class="whatsapp-popover" id="whatsapp-popover" role="dialog" aria-label="WhatsApp Demo Support" hidden>
+      <div class="whatsapp-popover-header">
+        <div>
+          <strong>Pickles E-commerce</strong>
+          <span>Demo WhatsApp Support</span>
+        </div>
+        <button type="button" class="whatsapp-close" id="whatsapp-close-btn" aria-label="Close WhatsApp demo chat">&times;</button>
+      </div>
+      <div class="whatsapp-popover-body">
+        <p class="whatsapp-bubble">
+          Namaste! Welcome to Pickles E-commerce. Ask about our mango, avakaya, non-veg pickles, or combo packs.
+        </p>
+        <p class="whatsapp-demo-note">
+          Demo widget only (+91 99999 00000). No external chat or real number is contacted.
+        </p>
+        <div class="whatsapp-quick-links">
+          <a href="#bestsellers" class="btn btn-primary btn-sm" id="whatsapp-browse-btn">Browse Pickles</a>
+          <a href="#contact" class="btn btn-outline btn-sm" id="whatsapp-contact-btn">Enquiry Form</a>
+        </div>
+      </div>
+    </div>
+
+    <button
+      type="button"
+      class="whatsapp-fab"
+      id="whatsapp-fab"
+      aria-label="Open WhatsApp support demo"
+      aria-expanded="false"
+      aria-controls="whatsapp-popover"
+      title="WhatsApp Support (Demo)"
+    >
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" fill="currentColor">
+        <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.353.615 4.652 1.784 6.678L2.667 29.333l6.817-1.745A13.28 13.28 0 0 0 16.004 29.333C23.368 29.333 29.333 23.36 29.333 16S23.368 2.667 16.004 2.667zm7.768 18.887c-.325.918-1.908 1.754-2.642 1.86-.676.098-1.532.14-2.473-.157-.57-.182-1.302-.424-2.24-.83-3.94-1.703-6.513-5.676-6.71-5.938-.197-.263-1.601-2.13-1.601-4.063 0-1.933 1.012-2.884 1.372-3.277.36-.394.786-.492 1.048-.492.262 0 .524.003.754.014.242.012.566-.092.885.676.325.786 1.113 2.719 1.211 2.916.098.197.164.426.033.688-.131.263-.197.426-.393.656-.197.23-.413.513-.59.688-.197.197-.402.41-.172.804.23.394 1.021 1.686 2.192 2.731 1.506 1.343 2.776 1.759 3.17 1.956.393.197.623.164.852-.098.23-.263.983-1.147 1.245-1.541.263-.394.525-.328.885-.197.361.131 2.294 1.082 2.687 1.279.394.197.656.295.754.459.098.164.098.951-.227 1.869z"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Accessible Live Toast Notification -->
+  <div class="toast" id="toast-notification" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
